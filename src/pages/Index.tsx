@@ -3,6 +3,10 @@ import Icon from "@/components/ui/icon";
 
 const EAGLE_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/ba72009a-a048-40a0-a1eb-9ce0dae32d6e.jpg";
 const WOLF_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/a87dd5de-6b08-41f8-b840-c5b48247f4cd.jpg";
+const BEAR_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/565e93d8-1405-4b1a-97f2-e2472880c02c.jpg";
+const LEOPARD_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/62dd1ff2-4c7c-4b4e-bd86-c05a6c1d29a0.jpg";
+const WHALE_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/0e40944c-aa95-482a-bc43-54699725f465.jpg";
+const OWL_IMG = "https://cdn.ezst.app/projects/96d725c3-de16-427f-9283-0c5c3d330c6c/files/46f0c52d-5487-41f4-beef-90f9fd6f7456.jpg";
 
 const GALLERY_PHOTOS = [
   {
@@ -31,22 +35,69 @@ const GALLERY_PHOTOS = [
   },
   {
     id: 3,
+    src: BEAR_IMG,
+    title: "The Great Catch",
+    author: "Kenji Mori",
+    location: "Katmai, Alaska",
+    likes: 631,
+    comments: [
+      { id: 1, author: "Lila F.", text: "Caught this exact moment! The spray of water is unreal.", time: "4h ago" },
+      { id: 2, author: "Ravi K.", text: "Bears in salmon season are pure power and grace.", time: "6h ago" },
+    ],
+  },
+  {
+    id: 4,
+    src: LEOPARD_IMG,
+    title: "Above the Savanna",
+    author: "Amara Diallo",
+    location: "Serengeti, Tanzania",
+    likes: 784,
+    comments: [
+      { id: 1, author: "Chen W.", text: "Leopards own the trees. This framing is perfect.", time: "2h ago" },
+    ],
+  },
+  {
+    id: 5,
+    src: WHALE_IMG,
+    title: "The Breach",
+    author: "Isabel Torres",
+    location: "Baja California, Mexico",
+    likes: 1102,
+    comments: [
+      { id: 1, author: "Oscar B.", text: "I gasped when I saw this. What a moment to witness.", time: "1h ago" },
+      { id: 2, author: "Hana M.", text: "The scale of this is just incomprehensible. Stunning.", time: "3h ago" },
+      { id: 3, author: "Lars E.", text: "How many hours did you spend at sea waiting for this?", time: "5h ago" },
+    ],
+  },
+  {
+    id: 6,
+    src: OWL_IMG,
+    title: "Silent Witness",
+    author: "Priya Nair",
+    location: "Lapland, Finland",
+    likes: 445,
+    comments: [
+      { id: 1, author: "Amara D.", text: "Those eyes — they look straight through you.", time: "30m ago" },
+    ],
+  },
+  {
+    id: 7,
     src: EAGLE_IMG,
     title: "Silent Sentinel",
-    author: "Priya Nair",
+    author: "Lars Erikson",
     location: "Himalayas, India",
     likes: 289,
     comments: [],
   },
   {
-    id: 4,
+    id: 8,
     src: WOLF_IMG,
     title: "Forest Dusk",
-    author: "Lars Erikson",
+    author: "Sofia Crane",
     location: "Lapland, Finland",
     likes: 401,
     comments: [
-      { id: 1, author: "Amara D.", text: "The composition is incredible — nature as a painting.", time: "30m ago" },
+      { id: 1, author: "James O.", text: "The composition is incredible — nature as a painting.", time: "30m ago" },
     ],
   },
 ];
